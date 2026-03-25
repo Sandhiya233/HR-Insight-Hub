@@ -1,0 +1,9 @@
+packages:
+  "recharts": "Data visualization for dashboard and performance charts"
+  "framer-motion": "Smooth animations for UI, chatbot, and voice command overlays"
+
+images: []
+
+notes:
+  - "This is a pure frontend application with mock data. No backend is required."
+  - "Using wouter for routing and TanStack query for local state management."
